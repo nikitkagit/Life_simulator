@@ -1,0 +1,22 @@
+команды:
+Photosynthesis = 0
+Menerogenesis = 1
+Move = 2
+Attack = 3
+EatPollut = 4
+ChangeDir = 5
+Goto = 6
+GiveResource = 7
+Devide = 8
+____________________
+вход:
+GetLightLevel = 0
+GetEnergyLevel = 1
+GetNeighboursCount = 2
+GetPollutionLevel = 3
+GetMineralsLevel = 4
+IsThereCellInThisDir = 5
+_______________________
+тип сравнения:
+IsMoreThan = 0
+IsLessThan = 1

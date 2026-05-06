@@ -1,0 +1,82 @@
+is_custom_seed 			0
+seed           			1980
+window_size    			1300 700
+
+killing_column_size     5
+killing_column_duration 5
+killing_column_pause    5
+killed_lay_from         0
+killed_lay_to           3
+
+dnacmd_photosynthesis_rand_freq      1.0
+dnacmd_menerogenesis_rand_freq       1.0
+dnacmd_move_rand_freq                1.0
+dnacmd_attack_rand_freq              1.0
+dnacmd_eat_pollut_rand_freq          0.0
+dnacmd_change_dir_rand_freq          1.0
+dnacmd_goto_rand_freq                1.0
+dnacmd_give_rand_freq                1.0
+dnacmd_devide_rand_freq              1.0
+dnacmd_create_armor_rand_freq        1.0
+dnacmd_goto_max_depth                10
+dnacmd_random_value_max              1000
+
+dna_mut_insert_new_branch_rand_freq  2.0
+dna_mut_insert_codon_rand_freq       2.0
+dna_mut_erase_codon_rand_freq        2.0
+dna_mut_randomize_codon_rand_freq    2.0
+dna_mut_bind_codon_rand_freq         2.0
+
+create_codon_data_rand_freq  1.0
+create_codon_if_rand_freq    1.0
+
+cell_mutation_chance    	6
+cell_age_factor                 1000
+cell_rotation_by_chance 	4
+cell_max_energy         	1000
+cell_max_minerals       	1000
+cell_max_armor                  1000
+cell_pollut_coeff_die   	10000
+
+cell_const_energy_dec         1
+cell_mengen_min_minerals      10
+cell_mengen_energy_inc        9
+cell_mineral_armor_coef       2.0;
+cell_mineral_photo_bonus      0.1;
+cell_attack_cost              1
+cell_attack_efficiency        0.5
+cell_attack_energy_inc        0
+cell_armor_effiicency         5.0
+cell_armor_cost               10
+cell_armor_move_debuff        0.25
+cell_armor_photo_debuff       0.25
+cell_organic_eat_efficiency   1.0
+cell_organic_energy_inc       0
+cell_organic_after_death_min  10
+cell_pollut_min_to_eat        20
+cell_pollut_energy_inc        10
+cell_pollut_after_death       0.5
+cell_devide_parent_frac       0.5
+cell_devide_auto_border       500
+cell_devide_cost              0
+
+cell_color_when_appears  255 255 255 255
+cell_color_angry         255 0 0 255
+cell_color_phtss         0 255 0 255
+cell_color_miner         0 0 255 255
+cell_color_pollut        0 0 0 255
+cell_color_blend_factor  0.2
+
+field_color_sky          60 175 255 255
+field_color_depth        0 30 80 255
+field_color_organic      170 170 170 255
+field_size               200 100
+field_num_of_segments    10
+field_light_level_max    7
+field_light_max_depth    6
+field_minerals_level_max 3
+field_minerals_max_depth 6
+field_pollution_max      1000
+field_minerals_max       1000
+field_undercurrent_speed 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+ctrl
